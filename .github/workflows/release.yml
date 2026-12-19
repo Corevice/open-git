@@ -57,7 +57,7 @@ jobs:
           cache-to: type=gha,mode=max
 
       - name: Scan frontend image for vulnerabilities
-        uses: aquasecurity/trivy-action@master
+        uses: aquasecurity/trivy-action@475ab18123c21804f6ef7a5d0f5c80d7f136cc78 # master 2026-12-01 (v0.36.0 の後)
         with:
           image-ref: ${{ steps.meta.outputs.image_base }}/web:sha-${{ github.sha }}
           format: sarif
@@ -90,7 +90,7 @@ jobs:
           cache-to: type=gha,mode=max
 
       - name: Scan backend image for vulnerabilities
-        uses: aquasecurity/trivy-action@master
+        uses: aquasecurity/trivy-action@475ab18123c21804f6ef7a5d0f5c80d7f136cc78 # master 2026-12-01 (v0.36.0 の後)
         with:
           image-ref: ${{ steps.meta.outputs.image_base }}/api:sha-${{ github.sha }}
           format: sarif
